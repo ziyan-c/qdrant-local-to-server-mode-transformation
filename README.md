@@ -1,4 +1,4 @@
-# qdrant-local-to-server-mode-transformation
+# qdrant-local-to-server
 
 A small, focused migration tool for converting a Qdrant Python local-mode database into a Docker-hosted Qdrant server deployment.
 
@@ -199,7 +199,7 @@ It exits with non-zero status if counts or sampled payloads do not match.
 ## Suggested CPU Server Flow
 
 ```bash
-cd /opt/qdrant-local-to-server-mode-transformation
+cd /opt/qdrant-local-to-server
 python3 -m venv .venv
 . .venv/bin/activate
 pip install -e .

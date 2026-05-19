@@ -1,5 +1,5 @@
 [project]
-name = "qdrant-local-to-server-mode-transformation"
+name = "qdrant-local-to-server"
 version = "0.1.0"
 description = "Copy Qdrant Python local-mode collections into a Docker/server-mode Qdrant instance."
 readme = "README.md"
