@@ -1,0 +1,16 @@
+# Private local configuration
+.local
+.local/
+
+# Runtime artifacts
+*.log
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+
+# Local transfer / migration scratch data
+data/
+tmp/
+*.sqlite
+*.sqlite-*
