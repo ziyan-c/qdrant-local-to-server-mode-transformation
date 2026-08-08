@@ -216,7 +216,7 @@ After verification, RAG-Flow can switch from local mode:
 RAG_FLOW_DB_PATH=/opt/rag-flow/qdrant-local-db/technical-manual-db
 ```
 
-to server mode, once RAG-Flow supports it:
+to server mode:
 
 ```env
 RAG_FLOW_QDRANT_URL=http://127.0.0.1:6333
